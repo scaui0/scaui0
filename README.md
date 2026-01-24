@@ -2,7 +2,7 @@
 
 ## Current Projects
 
-I am currently working on TXTControl, a library for controlling the fischertechnik TXT controller and creating robots, and PythonToMinecraft, a tool to translate plain Python code into Minecraft functions that allows you to create minigames in Vanilla.
+I am currently working on Lernilo, an app for learning Esperanto. 
 
 ## Project Ideas
 
